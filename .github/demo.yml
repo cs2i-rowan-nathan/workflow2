@@ -2,18 +2,18 @@ name: Demo
 
 on:
   push:
-    branches: 
+    branches:
       - main
 
 jobs:
-    build:
-    # Machine
-      runs-on: ubuntu-slim
-    # Steps
-      steps:
-        - name: Test 1
-          run: echo "Workflow running"
-        - name: Test 2
-          run: |
-            echo: "Lorem ipsum"
-            echo: "Dolor sit amet"
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Test 1
+        run: echo "Workflow running"
+
+      - name: Test 2
+        run: |
+          echo "Lorem ipsum"
+          echo "Dolor sit amet"
