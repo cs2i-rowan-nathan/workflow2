@@ -8,7 +8,6 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
       - name: Test 1
         run: echo "Workflow running"
@@ -17,3 +16,4 @@ jobs:
         run: |
           echo "Lorem ipsum"
           echo "Dolor sit amet"
+
